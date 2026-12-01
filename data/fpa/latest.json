@@ -1,96 +1,96 @@
 {
   "Arizona Cardinals": {
     "QB": {
-      "avg": 24.3,
-      "rank": 3,
-      "games": 11
+      "avg": 23.1,
+      "rank": 5,
+      "games": 12
     },
     "RB": {
-      "avg": 22.9,
-      "rank": 13,
-      "games": 11
+      "avg": 23.0,
+      "rank": 14,
+      "games": 12
     },
     "WR": {
-      "avg": 32.7,
-      "rank": 13,
-      "games": 11
+      "avg": 31.9,
+      "rank": 14,
+      "games": 12
     },
     "TE": {
-      "avg": 17.6,
+      "avg": 16.7,
       "rank": 4,
-      "games": 11
+      "games": 12
     }
   },
   "Atlanta Falcons": {
     "QB": {
-      "avg": 22.1,
-      "rank": 7,
-      "games": 10
+      "avg": 21.3,
+      "rank": 10,
+      "games": 11
     },
     "RB": {
       "avg": 27.5,
-      "rank": 4,
-      "games": 10
+      "rank": 2,
+      "games": 11
     },
     "WR": {
-      "avg": 35.4,
-      "rank": 7,
-      "games": 10
+      "avg": 33.9,
+      "rank": 8,
+      "games": 11
     },
     "TE": {
-      "avg": 12.9,
-      "rank": 17,
-      "games": 10
+      "avg": 13.6,
+      "rank": 13,
+      "games": 11
     }
   },
   "Baltimore Ravens": {
     "QB": {
-      "avg": 20.2,
-      "rank": 18,
-      "games": 11
+      "avg": 20.8,
+      "rank": 13,
+      "games": 12
     },
     "RB": {
-      "avg": 20.8,
-      "rank": 20,
-      "games": 11
+      "avg": 20.4,
+      "rank": 23,
+      "games": 12
     },
     "WR": {
-      "avg": 32.4,
-      "rank": 16,
-      "games": 11
+      "avg": 33.5,
+      "rank": 11,
+      "games": 12
     },
     "TE": {
-      "avg": 14.1,
-      "rank": 12,
-      "games": 11
+      "avg": 14.2,
+      "rank": 11,
+      "games": 12
     }
   },
   "Buffalo Bills": {
     "QB": {
-      "avg": 19.4,
-      "rank": 23,
-      "games": 10
+      "avg": 18.4,
+      "rank": 24,
+      "games": 11
     },
     "RB": {
-      "avg": 23.3,
-      "rank": 12,
-      "games": 10
+      "avg": 22.9,
+      "rank": 15,
+      "games": 11
     },
     "WR": {
-      "avg": 32.4,
-      "rank": 15,
-      "games": 10
+      "avg": 30.4,
+      "rank": 21,
+      "games": 11
     },
     "TE": {
-      "avg": 11.6,
-      "rank": 22,
-      "games": 10
+      "avg": 12.1,
+      "rank": 19,
+      "games": 11
     }
   },
   "Carolina Panthers": {
     "QB": {
       "avg": 19.8,
-      "rank": 22,
+      "rank": 21,
       "games": 10
     },
     "RB": {
@@ -100,547 +100,547 @@
     },
     "WR": {
       "avg": 31.9,
-      "rank": 18,
+      "rank": 15,
       "games": 10
     },
     "TE": {
       "avg": 12.1,
-      "rank": 20,
+      "rank": 18,
       "games": 10
     }
   },
   "Chicago Bears": {
     "QB": {
       "avg": 20.6,
-      "rank": 16,
-      "games": 10
+      "rank": 15,
+      "games": 11
     },
     "RB": {
-      "avg": 20.4,
-      "rank": 22,
-      "games": 10
+      "avg": 23.3,
+      "rank": 13,
+      "games": 11
     },
     "WR": {
-      "avg": 30.1,
-      "rank": 24,
-      "games": 10
+      "avg": 30.6,
+      "rank": 20,
+      "games": 11
     },
     "TE": {
-      "avg": 10.8,
-      "rank": 28,
-      "games": 10
+      "avg": 11.3,
+      "rank": 25,
+      "games": 11
     }
   },
   "Cincinnati Bengals": {
     "QB": {
-      "avg": 20.8,
-      "rank": 15,
-      "games": 10
+      "avg": 20.5,
+      "rank": 17,
+      "games": 11
     },
     "RB": {
-      "avg": 21.0,
-      "rank": 19,
-      "games": 10
+      "avg": 20.5,
+      "rank": 22,
+      "games": 11
     },
     "WR": {
-      "avg": 30.2,
-      "rank": 23,
-      "games": 10
+      "avg": 31.0,
+      "rank": 18,
+      "games": 11
     },
     "TE": {
-      "avg": 14.7,
-      "rank": 10,
-      "games": 10
+      "avg": 13.6,
+      "rank": 14,
+      "games": 11
     }
   },
   "Cleveland Browns": {
     "QB": {
-      "avg": 18.4,
+      "avg": 17.9,
       "rank": 26,
-      "games": 10
+      "games": 11
     },
     "RB": {
-      "avg": 20.6,
-      "rank": 21,
-      "games": 10
+      "avg": 20.2,
+      "rank": 25,
+      "games": 11
     },
     "WR": {
-      "avg": 31.7,
-      "rank": 19,
-      "games": 10
+      "avg": 29.3,
+      "rank": 24,
+      "games": 11
     },
     "TE": {
-      "avg": 14.3,
-      "rank": 11,
-      "games": 10
+      "avg": 14.9,
+      "rank": 10,
+      "games": 11
     }
   },
   "Dallas Cowboys": {
     "QB": {
-      "avg": 23.7,
-      "rank": 5,
-      "games": 11
+      "avg": 24.8,
+      "rank": 2,
+      "games": 12
     },
     "RB": {
-      "avg": 27.7,
-      "rank": 3,
-      "games": 11
+      "avg": 25.8,
+      "rank": 7,
+      "games": 12
     },
     "WR": {
-      "avg": 36.9,
-      "rank": 4,
-      "games": 11
+      "avg": 39.6,
+      "rank": 2,
+      "games": 12
     },
     "TE": {
-      "avg": 12.4,
-      "rank": 18,
-      "games": 11
+      "avg": 11.5,
+      "rank": 24,
+      "games": 12
     }
   },
   "Denver Broncos": {
     "QB": {
-      "avg": 22.0,
-      "rank": 9,
-      "games": 10
+      "avg": 21.0,
+      "rank": 11,
+      "games": 11
     },
     "RB": {
-      "avg": 24.6,
-      "rank": 8,
-      "games": 10
+      "avg": 23.6,
+      "rank": 10,
+      "games": 11
     },
     "WR": {
-      "avg": 28.4,
-      "rank": 27,
-      "games": 10
+      "avg": 28.1,
+      "rank": 25,
+      "games": 11
     },
     "TE": {
-      "avg": 18.5,
+      "avg": 16.9,
       "rank": 3,
-      "games": 10
+      "games": 11
     }
   },
   "Detroit Lions": {
     "QB": {
-      "avg": 24.4,
-      "rank": 2,
-      "games": 10
+      "avg": 24.6,
+      "rank": 3,
+      "games": 11
     },
     "RB": {
-      "avg": 18.6,
-      "rank": 29,
-      "games": 10
+      "avg": 21.8,
+      "rank": 18,
+      "games": 11
     },
     "WR": {
-      "avg": 32.8,
-      "rank": 12,
-      "games": 10
+      "avg": 33.4,
+      "rank": 13,
+      "games": 11
     },
     "TE": {
-      "avg": 20.8,
-      "rank": 1,
-      "games": 10
+      "avg": 20.2,
+      "rank": 2,
+      "games": 11
     }
   },
   "Green Bay Packers": {
     "QB": {
-      "avg": 18.7,
-      "rank": 25,
-      "games": 10
+      "avg": 17.6,
+      "rank": 27,
+      "games": 11
     },
     "RB": {
-      "avg": 25.3,
-      "rank": 7,
-      "games": 10
+      "avg": 27.1,
+      "rank": 3,
+      "games": 11
     },
     "WR": {
-      "avg": 36.1,
-      "rank": 5,
-      "games": 10
+      "avg": 34.0,
+      "rank": 7,
+      "games": 11
     },
     "TE": {
-      "avg": 10.1,
+      "avg": 9.9,
       "rank": 30,
-      "games": 10
+      "games": 11
     }
   },
   "Houston Texans": {
     "QB": {
-      "avg": 20.9,
-      "rank": 14,
-      "games": 10
+      "avg": 20.5,
+      "rank": 16,
+      "games": 11
     },
     "RB": {
-      "avg": 21.4,
-      "rank": 17,
-      "games": 10
+      "avg": 21.7,
+      "rank": 19,
+      "games": 11
     },
     "WR": {
-      "avg": 35.7,
-      "rank": 6,
-      "games": 10
+      "avg": 35.1,
+      "rank": 5,
+      "games": 11
     },
     "TE": {
       "avg": 10.0,
-      "rank": 31,
-      "games": 10
+      "rank": 29,
+      "games": 11
     }
   },
   "Indianapolis Colts": {
     "QB": {
-      "avg": 21.5,
-      "rank": 11,
-      "games": 11
+      "avg": 21.7,
+      "rank": 9,
+      "games": 12
     },
     "RB": {
-      "avg": 24.5,
-      "rank": 9,
-      "games": 11
+      "avg": 23.5,
+      "rank": 12,
+      "games": 12
     },
     "WR": {
-      "avg": 30.4,
-      "rank": 22,
-      "games": 11
+      "avg": 31.8,
+      "rank": 16,
+      "games": 12
     },
     "TE": {
-      "avg": 13.4,
-      "rank": 14,
-      "games": 11
+      "avg": 12.7,
+      "rank": 17,
+      "games": 12
     }
   },
   "Jacksonville Jaguars": {
     "QB": {
-      "avg": 18.9,
-      "rank": 24,
-      "games": 10
+      "avg": 19.6,
+      "rank": 23,
+      "games": 11
     },
     "RB": {
-      "avg": 18.2,
+      "avg": 17.9,
       "rank": 30,
-      "games": 10
+      "games": 11
     },
     "WR": {
-      "avg": 32.2,
-      "rank": 17,
-      "games": 10
+      "avg": 33.4,
+      "rank": 12,
+      "games": 11
     },
     "TE": {
-      "avg": 10.6,
-      "rank": 29,
-      "games": 10
+      "avg": 10.3,
+      "rank": 27,
+      "games": 11
     }
   },
   "Kansas City Chiefs": {
     "QB": {
-      "avg": 15.8,
+      "avg": 15.1,
       "rank": 30,
-      "games": 10
+      "games": 11
     },
     "RB": {
-      "avg": 18.7,
-      "rank": 28,
-      "games": 10
+      "avg": 19.1,
+      "rank": 29,
+      "games": 11
     },
     "WR": {
-      "avg": 24.3,
+      "avg": 22.9,
       "rank": 31,
-      "games": 10
+      "games": 11
     },
     "TE": {
-      "avg": 16.6,
+      "avg": 15.4,
       "rank": 6,
-      "games": 10
+      "games": 11
     }
   },
   "Las Vegas Raiders": {
     "QB": {
-      "avg": 23.8,
+      "avg": 23.5,
       "rank": 4,
-      "games": 11
+      "games": 12
     },
     "RB": {
-      "avg": 26.9,
+      "avg": 25.9,
       "rank": 5,
-      "games": 11
+      "games": 12
     },
     "WR": {
-      "avg": 33.5,
-      "rank": 10,
-      "games": 11
+      "avg": 33.8,
+      "rank": 9,
+      "games": 12
     },
     "TE": {
-      "avg": 16.7,
+      "avg": 16.3,
       "rank": 5,
-      "games": 11
+      "games": 12
     }
   },
   "Los Angeles Chargers": {
     "QB": {
-      "avg": 20.3,
-      "rank": 17,
-      "games": 10
+      "avg": 20.2,
+      "rank": 18,
+      "games": 11
     },
     "RB": {
-      "avg": 23.9,
-      "rank": 11,
-      "games": 10
+      "avg": 25.8,
+      "rank": 6,
+      "games": 11
     },
     "WR": {
-      "avg": 35.4,
-      "rank": 8,
-      "games": 10
+      "avg": 33.7,
+      "rank": 10,
+      "games": 11
     },
     "TE": {
-      "avg": 11.3,
-      "rank": 23,
-      "games": 10
+      "avg": 12.0,
+      "rank": 20,
+      "games": 11
     }
   },
   "Los Angeles Rams": {
     "QB": {
-      "avg": 17.6,
-      "rank": 29,
-      "games": 10
+      "avg": 17.4,
+      "rank": 28,
+      "games": 11
     },
     "RB": {
-      "avg": 17.7,
+      "avg": 17.3,
       "rank": 31,
-      "games": 10
+      "games": 11
     },
     "WR": {
-      "avg": 25.5,
+      "avg": 25.8,
       "rank": 30,
-      "games": 10
+      "games": 11
     },
     "TE": {
-      "avg": 10.8,
-      "rank": 27,
-      "games": 10
+      "avg": 10.3,
+      "rank": 26,
+      "games": 11
     }
   },
   "Miami Dolphins": {
     "QB": {
-      "avg": 20.1,
-      "rank": 19,
-      "games": 10
+      "avg": 19.7,
+      "rank": 22,
+      "games": 11
     },
     "RB": {
-      "avg": 26.3,
-      "rank": 6,
-      "games": 10
+      "avg": 25.4,
+      "rank": 8,
+      "games": 11
     },
     "WR": {
-      "avg": 26.9,
-      "rank": 29,
-      "games": 10
+      "avg": 27.2,
+      "rank": 28,
+      "games": 11
     },
     "TE": {
-      "avg": 15.3,
-      "rank": 8,
-      "games": 10
+      "avg": 14.9,
+      "rank": 9,
+      "games": 11
     }
   },
   "Minnesota Vikings": {
     "QB": {
-      "avg": 14.4,
-      "rank": 31,
-      "games": 10
+      "avg": 14.6,
+      "rank": 32,
+      "games": 11
     },
     "RB": {
-      "avg": 18.7,
+      "avg": 19.5,
       "rank": 27,
-      "games": 10
+      "games": 11
     },
     "WR": {
-      "avg": 27.8,
-      "rank": 28,
-      "games": 10
+      "avg": 26.9,
+      "rank": 29,
+      "games": 11
     },
     "TE": {
-      "avg": 9.9,
+      "avg": 9.8,
       "rank": 32,
-      "games": 10
+      "games": 11
     }
   },
   "New England Patriots": {
     "QB": {
-      "avg": 21.7,
-      "rank": 10,
-      "games": 10
+      "avg": 20.8,
+      "rank": 14,
+      "games": 11
     },
     "RB": {
-      "avg": 21.7,
+      "avg": 22.1,
       "rank": 16,
-      "games": 10
+      "games": 11
     },
     "WR": {
-      "avg": 38.7,
-      "rank": 2,
-      "games": 10
+      "avg": 37.3,
+      "rank": 4,
+      "games": 11
     },
     "TE": {
-      "avg": 10.9,
-      "rank": 26,
-      "games": 10
+      "avg": 9.9,
+      "rank": 31,
+      "games": 11
     }
   },
   "New Orleans Saints": {
     "QB": {
       "avg": 19.8,
-      "rank": 21,
-      "games": 10
+      "rank": 20,
+      "games": 11
     },
     "RB": {
-      "avg": 28.5,
-      "rank": 2,
-      "games": 10
+      "avg": 26.9,
+      "rank": 4,
+      "games": 11
     },
     "WR": {
-      "avg": 28.6,
-      "rank": 25,
-      "games": 10
+      "avg": 27.8,
+      "rank": 26,
+      "games": 11
     },
     "TE": {
-      "avg": 15.7,
+      "avg": 15.3,
       "rank": 7,
-      "games": 10
+      "games": 11
     }
   },
   "New York Giants": {
     "QB": {
       "avg": 22.0,
-      "rank": 8,
-      "games": 10
+      "rank": 7,
+      "games": 11
     },
     "RB": {
-      "avg": 18.7,
-      "rank": 26,
-      "games": 10
+      "avg": 20.2,
+      "rank": 24,
+      "games": 11
     },
     "WR": {
-      "avg": 32.6,
-      "rank": 14,
-      "games": 10
+      "avg": 30.7,
+      "rank": 19,
+      "games": 11
     },
     "TE": {
       "avg": 12.0,
       "rank": 21,
-      "games": 10
+      "games": 11
     }
   },
   "New York Jets": {
     "QB": {
-      "avg": 21.4,
+      "avg": 20.9,
       "rank": 12,
-      "games": 11
+      "games": 12
     },
     "RB": {
-      "avg": 24.1,
-      "rank": 10,
-      "games": 11
+      "avg": 24.0,
+      "rank": 9,
+      "games": 12
     },
     "WR": {
-      "avg": 28.6,
-      "rank": 26,
-      "games": 11
+      "avg": 27.7,
+      "rank": 27,
+      "games": 12
     },
     "TE": {
-      "avg": 13.2,
-      "rank": 15,
-      "games": 11
+      "avg": 13.8,
+      "rank": 12,
+      "games": 12
     }
   },
   "Philadelphia Eagles": {
     "QB": {
-      "avg": 21.1,
-      "rank": 13,
-      "games": 10
+      "avg": 21.9,
+      "rank": 8,
+      "games": 11
     },
     "RB": {
-      "avg": 19.0,
-      "rank": 25,
-      "games": 10
+      "avg": 20.6,
+      "rank": 21,
+      "games": 11
     },
     "WR": {
-      "avg": 37.8,
+      "avg": 38.5,
       "rank": 3,
-      "games": 10
+      "games": 11
     },
     "TE": {
-      "avg": 10.9,
-      "rank": 25,
-      "games": 10
+      "avg": 10.1,
+      "rank": 28,
+      "games": 11
     }
   },
   "Pittsburgh Steelers": {
     "QB": {
-      "avg": 18.0,
-      "rank": 28,
-      "games": 10
+      "avg": 17.2,
+      "rank": 29,
+      "games": 11
     },
     "RB": {
-      "avg": 22.1,
-      "rank": 15,
-      "games": 10
+      "avg": 21.9,
+      "rank": 17,
+      "games": 11
     },
     "WR": {
-      "avg": 30.7,
-      "rank": 20,
-      "games": 10
+      "avg": 29.8,
+      "rank": 23,
+      "games": 11
     },
     "TE": {
-      "avg": 12.2,
-      "rank": 19,
-      "games": 10
+      "avg": 11.6,
+      "rank": 22,
+      "games": 11
     }
   },
   "San Francisco 49ers": {
     "QB": {
-      "avg": 20.0,
-      "rank": 20,
-      "games": 10
+      "avg": 20.1,
+      "rank": 19,
+      "games": 11
     },
     "RB": {
-      "avg": 20.0,
-      "rank": 23,
-      "games": 10
+      "avg": 19.5,
+      "rank": 28,
+      "games": 11
     },
     "WR": {
-      "avg": 34.2,
-      "rank": 9,
-      "games": 10
+      "avg": 34.8,
+      "rank": 6,
+      "games": 11
     },
     "TE": {
-      "avg": 13.5,
-      "rank": 13,
-      "games": 10
+      "avg": 12.7,
+      "rank": 16,
+      "games": 11
     }
   },
   "Seattle Seahawks": {
     "QB": {
-      "avg": 14.1,
-      "rank": 32,
-      "games": 10
+      "avg": 14.7,
+      "rank": 31,
+      "games": 11
     },
     "RB": {
       "avg": 19.8,
-      "rank": 24,
-      "games": 10
+      "rank": 26,
+      "games": 11
     },
     "WR": {
-      "avg": 21.8,
+      "avg": 22.1,
       "rank": 32,
-      "games": 10
+      "games": 11
     },
     "TE": {
-      "avg": 11.3,
-      "rank": 24,
-      "games": 10
+      "avg": 11.6,
+      "rank": 23,
+      "games": 11
     }
   },
   "Tampa Bay Buccaneers": {
     "QB": {
       "avg": 18.3,
-      "rank": 27,
+      "rank": 25,
       "games": 10
     },
     "RB": {
@@ -650,61 +650,61 @@
     },
     "WR": {
       "avg": 30.4,
-      "rank": 21,
+      "rank": 22,
       "games": 10
     },
     "TE": {
       "avg": 15.0,
-      "rank": 9,
+      "rank": 8,
       "games": 10
     }
   },
   "Tennessee Titans": {
     "QB": {
-      "avg": 25.6,
+      "avg": 25.0,
       "rank": 1,
-      "games": 10
+      "games": 11
     },
     "RB": {
-      "avg": 22.7,
-      "rank": 14,
-      "games": 10
+      "avg": 23.6,
+      "rank": 11,
+      "games": 11
     },
     "WR": {
-      "avg": 45.2,
+      "avg": 44.0,
       "rank": 1,
-      "games": 10
+      "games": 11
     },
     "TE": {
-      "avg": 13.2,
-      "rank": 16,
-      "games": 10
+      "avg": 13.1,
+      "rank": 15,
+      "games": 11
     }
   },
   "Washington Commanders": {
     "QB": {
-      "avg": 23.3,
+      "avg": 22.8,
       "rank": 6,
-      "games": 10
+      "games": 11
     },
     "RB": {
-      "avg": 21.2,
-      "rank": 18,
-      "games": 10
+      "avg": 21.3,
+      "rank": 20,
+      "games": 11
     },
     "WR": {
-      "avg": 32.9,
-      "rank": 11,
-      "games": 10
+      "avg": 31.4,
+      "rank": 17,
+      "games": 11
     },
     "TE": {
-      "avg": 20.7,
-      "rank": 2,
-      "games": 10
+      "avg": 20.5,
+      "rank": 1,
+      "games": 11
     }
   },
   "_meta": {
-    "scraped_at": "2026-11-24",
+    "scraped_at": "2026-12-01",
     "season": 2026,
     "scoring": "PPR",
     "source": "fftoday.com (LeagueID=107644)"
