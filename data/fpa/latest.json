@@ -12,7 +12,7 @@
     },
     "WR": {
       "avg": 31.9,
-      "rank": 14,
+      "rank": 15,
       "games": 12
     },
     "TE": {
@@ -68,7 +68,7 @@
   "Buffalo Bills": {
     "QB": {
       "avg": 18.4,
-      "rank": 24,
+      "rank": 25,
       "games": 11
     },
     "RB": {
@@ -78,7 +78,7 @@
     },
     "WR": {
       "avg": 30.4,
-      "rank": 21,
+      "rank": 22,
       "games": 11
     },
     "TE": {
@@ -89,24 +89,24 @@
   },
   "Carolina Panthers": {
     "QB": {
-      "avg": 19.8,
-      "rank": 21,
-      "games": 10
+      "avg": 20.0,
+      "rank": 20,
+      "games": 11
     },
     "RB": {
-      "avg": 28.6,
+      "avg": 29.4,
       "rank": 1,
-      "games": 10
+      "games": 11
     },
     "WR": {
-      "avg": 31.9,
-      "rank": 15,
-      "games": 10
+      "avg": 32.7,
+      "rank": 14,
+      "games": 11
     },
     "TE": {
-      "avg": 12.1,
+      "avg": 12.6,
       "rank": 18,
-      "games": 10
+      "games": 11
     }
   },
   "Chicago Bears": {
@@ -122,7 +122,7 @@
     },
     "WR": {
       "avg": 30.6,
-      "rank": 20,
+      "rank": 21,
       "games": 11
     },
     "TE": {
@@ -144,7 +144,7 @@
     },
     "WR": {
       "avg": 31.0,
-      "rank": 18,
+      "rank": 19,
       "games": 11
     },
     "TE": {
@@ -315,7 +315,7 @@
     },
     "RB": {
       "avg": 17.9,
-      "rank": 30,
+      "rank": 31,
       "games": 11
     },
     "WR": {
@@ -337,7 +337,7 @@
     },
     "RB": {
       "avg": 19.1,
-      "rank": 29,
+      "rank": 30,
       "games": 11
     },
     "WR": {
@@ -403,7 +403,7 @@
     },
     "RB": {
       "avg": 17.3,
-      "rank": 31,
+      "rank": 32,
       "games": 11
     },
     "WR": {
@@ -447,7 +447,7 @@
     },
     "RB": {
       "avg": 19.5,
-      "rank": 27,
+      "rank": 28,
       "games": 11
     },
     "WR": {
@@ -486,7 +486,7 @@
   "New Orleans Saints": {
     "QB": {
       "avg": 19.8,
-      "rank": 20,
+      "rank": 21,
       "games": 11
     },
     "RB": {
@@ -518,7 +518,7 @@
     },
     "WR": {
       "avg": 30.7,
-      "rank": 19,
+      "rank": 20,
       "games": 11
     },
     "TE": {
@@ -601,7 +601,7 @@
     },
     "RB": {
       "avg": 19.5,
-      "rank": 28,
+      "rank": 29,
       "games": 11
     },
     "WR": {
@@ -639,24 +639,24 @@
   },
   "Tampa Bay Buccaneers": {
     "QB": {
-      "avg": 18.3,
-      "rank": 25,
-      "games": 10
+      "avg": 18.8,
+      "rank": 24,
+      "games": 11
     },
     "RB": {
-      "avg": 17.2,
-      "rank": 32,
-      "games": 10
+      "avg": 19.6,
+      "rank": 27,
+      "games": 11
     },
     "WR": {
-      "avg": 30.4,
-      "rank": 22,
-      "games": 10
+      "avg": 31.6,
+      "rank": 17,
+      "games": 11
     },
     "TE": {
       "avg": 15.0,
       "rank": 8,
-      "games": 10
+      "games": 11
     }
   },
   "Tennessee Titans": {
@@ -694,7 +694,7 @@
     },
     "WR": {
       "avg": 31.4,
-      "rank": 17,
+      "rank": 18,
       "games": 11
     },
     "TE": {
@@ -704,7 +704,7 @@
     }
   },
   "_meta": {
-    "scraped_at": "2026-12-01",
+    "scraped_at": "2026-12-02",
     "season": 2026,
     "scoring": "PPR",
     "source": "fftoday.com (LeagueID=107644)"
