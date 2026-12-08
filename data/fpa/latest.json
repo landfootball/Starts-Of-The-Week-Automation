@@ -177,24 +177,24 @@
   },
   "Dallas Cowboys": {
     "QB": {
-      "avg": 24.8,
-      "rank": 2,
-      "games": 12
+      "avg": 23.4,
+      "rank": 4,
+      "games": 13
     },
     "RB": {
-      "avg": 25.8,
-      "rank": 7,
-      "games": 12
+      "avg": 26.7,
+      "rank": 4,
+      "games": 13
     },
     "WR": {
-      "avg": 39.6,
-      "rank": 2,
-      "games": 12
+      "avg": 37.6,
+      "rank": 3,
+      "games": 13
     },
     "TE": {
-      "avg": 11.5,
-      "rank": 23,
-      "games": 12
+      "avg": 11.9,
+      "rank": 22,
+      "games": 13
     }
   },
   "Denver Broncos": {
@@ -222,7 +222,7 @@
   "Detroit Lions": {
     "QB": {
       "avg": 24.0,
-      "rank": 3,
+      "rank": 2,
       "games": 12
     },
     "RB": {
@@ -332,7 +332,7 @@
   "Kansas City Chiefs": {
     "QB": {
       "avg": 14.8,
-      "rank": 31,
+      "rank": 32,
       "games": 12
     },
     "RB": {
@@ -354,12 +354,12 @@
   "Las Vegas Raiders": {
     "QB": {
       "avg": 23.5,
-      "rank": 4,
+      "rank": 3,
       "games": 12
     },
     "RB": {
       "avg": 25.9,
-      "rank": 6,
+      "rank": 7,
       "games": 12
     },
     "WR": {
@@ -425,7 +425,7 @@
     },
     "RB": {
       "avg": 26.4,
-      "rank": 4,
+      "rank": 5,
       "games": 12
     },
     "WR": {
@@ -447,7 +447,7 @@
     },
     "RB": {
       "avg": 19.2,
-      "rank": 28,
+      "rank": 27,
       "games": 12
     },
     "WR": {
@@ -491,7 +491,7 @@
     },
     "RB": {
       "avg": 26.0,
-      "rank": 5,
+      "rank": 6,
       "games": 12
     },
     "WR": {
@@ -562,7 +562,7 @@
     },
     "WR": {
       "avg": 39.4,
-      "rank": 3,
+      "rank": 2,
       "games": 12
     },
     "TE": {
@@ -589,7 +589,7 @@
     },
     "TE": {
       "avg": 11.5,
-      "rank": 24,
+      "rank": 23,
       "games": 12
     }
   },
@@ -601,7 +601,7 @@
     },
     "RB": {
       "avg": 19.3,
-      "rank": 27,
+      "rank": 26,
       "games": 12
     },
     "WR": {
@@ -617,24 +617,24 @@
   },
   "Seattle Seahawks": {
     "QB": {
-      "avg": 14.7,
-      "rank": 32,
-      "games": 11
+      "avg": 14.9,
+      "rank": 31,
+      "games": 12
     },
     "RB": {
-      "avg": 19.8,
-      "rank": 26,
-      "games": 11
+      "avg": 19.0,
+      "rank": 28,
+      "games": 12
     },
     "WR": {
-      "avg": 22.1,
+      "avg": 23.1,
       "rank": 31,
-      "games": 11
+      "games": 12
     },
     "TE": {
-      "avg": 11.6,
-      "rank": 22,
-      "games": 11
+      "avg": 11.3,
+      "rank": 24,
+      "games": 12
     }
   },
   "Tampa Bay Buccaneers": {

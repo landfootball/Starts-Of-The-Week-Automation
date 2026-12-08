@@ -150,7 +150,7 @@
       "label": "Red Zone TD% Allowed",
       "value": 65.96,
       "value_display": "65.96%",
-      "rank": 7,
+      "rank": 6,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -216,7 +216,7 @@
       "label": "Pass Yards Allowed/G",
       "value": 235.1,
       "value_display": "235.1",
-      "rank": 6,
+      "rank": 5,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -336,7 +336,7 @@
       "label": "Red Zone TD% Allowed",
       "value": 65.91,
       "value_display": "65.91%",
-      "rank": 8,
+      "rank": 7,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -502,7 +502,7 @@
       "label": "Sacks/G (defense)",
       "value": 2.5,
       "value_display": "2.5",
-      "rank": 14,
+      "rank": 13,
       "higher_is_better": false,
       "positions": [
         "QB"
@@ -535,7 +535,7 @@
       "label": "Pass Attempts Allowed/G",
       "value": 31.4,
       "value_display": "31.4",
-      "rank": 23,
+      "rank": 22,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -642,7 +642,7 @@
       "label": "Completions Allowed/G",
       "value": 21.2,
       "value_display": "21.2",
-      "rank": 10,
+      "rank": 9,
       "higher_is_better": true,
       "positions": [
         "WR",
@@ -663,7 +663,7 @@
       "label": "3rd Down Conv % Allowed",
       "value": 33.11,
       "value_display": "33.11%",
-      "rank": 26,
+      "rank": 27,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -688,7 +688,7 @@
       "label": "Sacks/G (defense)",
       "value": 2.5,
       "value_display": "2.5",
-      "rank": 14,
+      "rank": 13,
       "higher_is_better": false,
       "positions": [
         "QB"
@@ -884,7 +884,7 @@
       "label": "INTs Forced/G (defense)",
       "value": 0.8,
       "value_display": "0.8",
-      "rank": 9,
+      "rank": 10,
       "higher_is_better": false,
       "positions": [
         "QB"
@@ -1093,7 +1093,7 @@
       "label": "Pass Attempts Allowed/G",
       "value": 31.4,
       "value_display": "31.4",
-      "rank": 23,
+      "rank": 22,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -1490,8 +1490,8 @@
   "Dallas Cowboys": {
     "opponent-points-per-game": {
       "label": "Points Allowed/G",
-      "value": 29.3,
-      "value_display": "29.3",
+      "value": 29.8,
+      "value_display": "29.8",
       "rank": 2,
       "higher_is_better": true,
       "positions": [
@@ -1503,8 +1503,8 @@
     },
     "opponent-yards-per-game": {
       "label": "Total Yards Allowed/G",
-      "value": 387.8,
-      "value_display": "387.8",
+      "value": 383.8,
+      "value_display": "383.8",
       "rank": 2,
       "higher_is_better": true,
       "positions": [
@@ -1516,9 +1516,9 @@
     },
     "opponent-passing-yards-per-game": {
       "label": "Pass Yards Allowed/G",
-      "value": 243.2,
-      "value_display": "243.2",
-      "rank": 3,
+      "value": 234.3,
+      "value_display": "234.3",
+      "rank": 6,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -1528,8 +1528,8 @@
     },
     "opponent-rushing-yards-per-game": {
       "label": "Rush Yards Allowed/G",
-      "value": 144.6,
-      "value_display": "144.6",
+      "value": 149.5,
+      "value_display": "149.5",
       "rank": 1,
       "higher_is_better": true,
       "positions": [
@@ -1548,9 +1548,9 @@
     },
     "opponent-passing-touchdowns-per-game": {
       "label": "Pass TDs Allowed/G",
-      "value": 2.0,
-      "value_display": "2.0",
-      "rank": 4,
+      "value": 1.8,
+      "value_display": "1.8",
+      "rank": 5,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -1560,9 +1560,9 @@
     },
     "opponent-rushing-touchdowns-per-game": {
       "label": "Rush TDs Allowed/G",
-      "value": 1.3,
-      "value_display": "1.3",
-      "rank": 6,
+      "value": 1.5,
+      "value_display": "1.5",
+      "rank": 3,
       "higher_is_better": true,
       "positions": [
         "RB"
@@ -1570,9 +1570,9 @@
     },
     "opponent-completions-per-game": {
       "label": "Completions Allowed/G",
-      "value": 21.5,
-      "value_display": "21.5",
-      "rank": 9,
+      "value": 20.6,
+      "value_display": "20.6",
+      "rank": 14,
       "higher_is_better": true,
       "positions": [
         "WR",
@@ -1583,7 +1583,7 @@
       "label": "Yards/Pass Attempt Allowed",
       "value": 7.6,
       "value_display": "7.6",
-      "rank": 6,
+      "rank": 4,
       "higher_is_better": true,
       "positions": [
         "QB"
@@ -1591,8 +1591,8 @@
     },
     "opponent-third-down-conversion-pct": {
       "label": "3rd Down Conv % Allowed",
-      "value": 46.31,
-      "value_display": "46.31%",
+      "value": 46.2,
+      "value_display": "46.20%",
       "rank": 2,
       "higher_is_better": true,
       "positions": [
@@ -1604,8 +1604,8 @@
     },
     "opponent-average-team-passer-rating": {
       "label": "Passer Rating Allowed",
-      "value": 106.9,
-      "value_display": "106.9",
+      "value": 106.7,
+      "value_display": "106.7",
       "rank": 1,
       "higher_is_better": true,
       "positions": [
@@ -1616,9 +1616,9 @@
     },
     "sacks-per-game": {
       "label": "Sacks/G (defense)",
-      "value": 2.7,
-      "value_display": "2.7",
-      "rank": 11,
+      "value": 2.5,
+      "value_display": "2.5",
+      "rank": 12,
       "higher_is_better": false,
       "positions": [
         "QB"
@@ -1628,7 +1628,7 @@
       "label": "INTs Forced/G (defense)",
       "value": 0.4,
       "value_display": "0.4",
-      "rank": 27,
+      "rank": 29,
       "higher_is_better": false,
       "positions": [
         "QB"
@@ -1636,9 +1636,9 @@
     },
     "opponent-red-zone-scoring-pct": {
       "label": "Red Zone TD% Allowed",
-      "value": 65.12,
-      "value_display": "65.12%",
-      "rank": 10,
+      "value": 65.31,
+      "value_display": "65.31%",
+      "rank": 9,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -1649,9 +1649,9 @@
     },
     "opponent-pass-attempts-per-game": {
       "label": "Pass Attempts Allowed/G",
-      "value": 32.1,
-      "value_display": "32.1",
-      "rank": 19,
+      "value": 30.7,
+      "value_display": "30.7",
+      "rank": 24,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -1661,8 +1661,8 @@
     },
     "opponent-touchdowns-per-game": {
       "label": "Total TDs Allowed/G",
-      "value": 3.4,
-      "value_display": "3.4",
+      "value": 3.5,
+      "value_display": "3.5",
       "rank": 3,
       "higher_is_better": true,
       "positions": [
@@ -1758,7 +1758,7 @@
       "label": "Completions Allowed/G",
       "value": 20.8,
       "value_display": "20.8",
-      "rank": 13,
+      "rank": 12,
       "higher_is_better": true,
       "positions": [
         "WR",
@@ -1890,7 +1890,7 @@
       "label": "Pass Yards Allowed/G",
       "value": 241.3,
       "value_display": "241.3",
-      "rank": 4,
+      "rank": 3,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -1922,7 +1922,7 @@
       "label": "Pass TDs Allowed/G",
       "value": 2.0,
       "value_display": "2.0",
-      "rank": 4,
+      "rank": 3,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -2010,7 +2010,7 @@
       "label": "Red Zone TD% Allowed",
       "value": 65.85,
       "value_display": "65.85%",
-      "rank": 9,
+      "rank": 8,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -2130,7 +2130,7 @@
       "label": "Completions Allowed/G",
       "value": 21.0,
       "value_display": "21.0",
-      "rank": 11,
+      "rank": 10,
       "higher_is_better": true,
       "positions": [
         "WR",
@@ -2196,7 +2196,7 @@
       "label": "Red Zone TD% Allowed",
       "value": 62.5,
       "value_display": "62.50%",
-      "rank": 12,
+      "rank": 11,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -2262,7 +2262,7 @@
       "label": "Pass Yards Allowed/G",
       "value": 235.9,
       "value_display": "235.9",
-      "rank": 5,
+      "rank": 4,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -2316,7 +2316,7 @@
       "label": "Completions Allowed/G",
       "value": 20.7,
       "value_display": "20.7",
-      "rank": 14,
+      "rank": 13,
       "higher_is_better": true,
       "positions": [
         "WR",
@@ -2523,7 +2523,7 @@
       "label": "3rd Down Conv % Allowed",
       "value": 33.1,
       "value_display": "33.10%",
-      "rank": 27,
+      "rank": 28,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -3038,7 +3038,7 @@
       "label": "Pass TDs Allowed/G",
       "value": 2.0,
       "value_display": "2.0",
-      "rank": 4,
+      "rank": 3,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -3071,7 +3071,7 @@
       "label": "Yards/Pass Attempt Allowed",
       "value": 7.6,
       "value_display": "7.6",
-      "rank": 5,
+      "rank": 6,
       "higher_is_better": true,
       "positions": [
         "QB"
@@ -3139,7 +3139,7 @@
       "label": "Pass Attempts Allowed/G",
       "value": 30.8,
       "value_display": "30.8",
-      "rank": 25,
+      "rank": 23,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -3236,7 +3236,7 @@
       "label": "Rush TDs Allowed/G",
       "value": 1.4,
       "value_display": "1.4",
-      "rank": 3,
+      "rank": 4,
       "higher_is_better": true,
       "positions": [
         "RB"
@@ -3257,7 +3257,7 @@
       "label": "Yards/Pass Attempt Allowed",
       "value": 7.6,
       "value_display": "7.6",
-      "rank": 4,
+      "rank": 5,
       "higher_is_better": true,
       "positions": [
         "QB"
@@ -3302,7 +3302,7 @@
       "label": "INTs Forced/G (defense)",
       "value": 0.8,
       "value_display": "0.8",
-      "rank": 9,
+      "rank": 10,
       "higher_is_better": false,
       "positions": [
         "QB"
@@ -3466,7 +3466,7 @@
       "label": "Passer Rating Allowed",
       "value": 76.7,
       "value_display": "76.7",
-      "rank": 30,
+      "rank": 29,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -3511,7 +3511,7 @@
       "label": "Pass Attempts Allowed/G",
       "value": 31.9,
       "value_display": "31.9",
-      "rank": 21,
+      "rank": 20,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -4069,7 +4069,7 @@
       "label": "Pass Attempts Allowed/G",
       "value": 31.9,
       "value_display": "31.9",
-      "rank": 21,
+      "rank": 20,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -4428,7 +4428,7 @@
       "label": "Red Zone TD% Allowed",
       "value": 64.71,
       "value_display": "64.71%",
-      "rank": 11,
+      "rank": 10,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -4941,7 +4941,7 @@
       "label": "3rd Down Conv % Allowed",
       "value": 33.56,
       "value_display": "33.56%",
-      "rank": 25,
+      "rank": 26,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -4976,7 +4976,7 @@
       "label": "INTs Forced/G (defense)",
       "value": 0.8,
       "value_display": "0.8",
-      "rank": 9,
+      "rank": 10,
       "higher_is_better": false,
       "positions": [
         "QB"
@@ -5210,8 +5210,8 @@
   "Seattle Seahawks": {
     "opponent-points-per-game": {
       "label": "Points Allowed/G",
-      "value": 17.7,
-      "value_display": "17.7",
+      "value": 17.1,
+      "value_display": "17.1",
       "rank": 30,
       "higher_is_better": true,
       "positions": [
@@ -5223,8 +5223,8 @@
     },
     "opponent-yards-per-game": {
       "label": "Total Yards Allowed/G",
-      "value": 243.5,
-      "value_display": "243.5",
+      "value": 246.3,
+      "value_display": "246.3",
       "rank": 32,
       "higher_is_better": true,
       "positions": [
@@ -5236,8 +5236,8 @@
     },
     "opponent-passing-yards-per-game": {
       "label": "Pass Yards Allowed/G",
-      "value": 155.5,
-      "value_display": "155.5",
+      "value": 159.3,
+      "value_display": "159.3",
       "rank": 32,
       "higher_is_better": true,
       "positions": [
@@ -5248,8 +5248,8 @@
     },
     "opponent-rushing-yards-per-game": {
       "label": "Rush Yards Allowed/G",
-      "value": 88.0,
-      "value_display": "88.0",
+      "value": 87.0,
+      "value_display": "87.0",
       "rank": 30,
       "higher_is_better": true,
       "positions": [
@@ -5282,7 +5282,7 @@
       "label": "Rush TDs Allowed/G",
       "value": 0.7,
       "value_display": "0.7",
-      "rank": 23,
+      "rank": 26,
       "higher_is_better": true,
       "positions": [
         "RB"
@@ -5290,8 +5290,8 @@
     },
     "opponent-completions-per-game": {
       "label": "Completions Allowed/G",
-      "value": 19.4,
-      "value_display": "19.4",
+      "value": 19.3,
+      "value_display": "19.3",
       "rank": 27,
       "higher_is_better": true,
       "positions": [
@@ -5301,8 +5301,8 @@
     },
     "opponent-yards-per-pass-attempt": {
       "label": "Yards/Pass Attempt Allowed",
-      "value": 5.0,
-      "value_display": "5.0",
+      "value": 5.2,
+      "value_display": "5.2",
       "rank": 32,
       "higher_is_better": true,
       "positions": [
@@ -5311,9 +5311,9 @@
     },
     "opponent-third-down-conversion-pct": {
       "label": "3rd Down Conv % Allowed",
-      "value": 32.89,
-      "value_display": "32.89%",
-      "rank": 28,
+      "value": 33.94,
+      "value_display": "33.94%",
+      "rank": 25,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -5324,9 +5324,9 @@
     },
     "opponent-average-team-passer-rating": {
       "label": "Passer Rating Allowed",
-      "value": 76.9,
-      "value_display": "76.9",
-      "rank": 29,
+      "value": 76.6,
+      "value_display": "76.6",
+      "rank": 30,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -5346,9 +5346,9 @@
     },
     "interceptions-per-game": {
       "label": "INTs Forced/G (defense)",
-      "value": 0.8,
-      "value_display": "0.8",
-      "rank": 13,
+      "value": 0.9,
+      "value_display": "0.9",
+      "rank": 8,
       "higher_is_better": false,
       "positions": [
         "QB"
@@ -5356,9 +5356,9 @@
     },
     "opponent-red-zone-scoring-pct": {
       "label": "Red Zone TD% Allowed",
-      "value": 66.67,
-      "value_display": "66.67%",
-      "rank": 6,
+      "value": 62.07,
+      "value_display": "62.07%",
+      "rank": 12,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -5369,9 +5369,9 @@
     },
     "opponent-pass-attempts-per-game": {
       "label": "Pass Attempts Allowed/G",
-      "value": 31.0,
-      "value_display": "31.0",
-      "rank": 24,
+      "value": 30.7,
+      "value_display": "30.7",
+      "rank": 25,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -5381,9 +5381,9 @@
     },
     "opponent-touchdowns-per-game": {
       "label": "Total TDs Allowed/G",
-      "value": 1.9,
-      "value_display": "1.9",
-      "rank": 27,
+      "value": 1.8,
+      "value_display": "1.8",
+      "rank": 28,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -5478,7 +5478,7 @@
       "label": "Completions Allowed/G",
       "value": 20.8,
       "value_display": "20.8",
-      "rank": 13,
+      "rank": 12,
       "higher_is_better": true,
       "positions": [
         "WR",
@@ -5828,7 +5828,7 @@
       "label": "Pass TDs Allowed/G",
       "value": 1.9,
       "value_display": "1.9",
-      "rank": 5,
+      "rank": 4,
       "higher_is_better": true,
       "positions": [
         "QB",
@@ -5906,7 +5906,7 @@
       "label": "INTs Forced/G (defense)",
       "value": 0.8,
       "value_display": "0.8",
-      "rank": 9,
+      "rank": 10,
       "higher_is_better": false,
       "positions": [
         "QB"
@@ -5954,8 +5954,8 @@
   "_meta": {
     "scraped_at": "2026-12-08",
     "season": 2026,
-    "nfl_week": 13,
+    "nfl_week": 14,
     "season_type": "regular",
-    "weeks_included": "1\u201313"
+    "weeks_included": "1\u201314"
   }
 }
