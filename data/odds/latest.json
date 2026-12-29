@@ -1,344 +1,336 @@
 {
   "games": [
     {
-      "home_team": "Detroit Lions",
-      "away_team": "New York Giants",
-      "game_total": 50.5,
-      "home_implied": 37.4,
-      "away_implied": 13.1,
-      "game_total_rank": 4
-    },
-    {
       "home_team": "Cincinnati Bengals",
       "away_team": "Baltimore Ravens",
       "game_total": 51.5,
-      "home_implied": 40.7,
-      "away_implied": 10.8,
+      "home_implied": 40.8,
+      "away_implied": 10.7,
       "game_total_rank": 2
     },
     {
       "home_team": "Jacksonville Jaguars",
       "away_team": "Washington Commanders",
       "game_total": 45.5,
-      "home_implied": 34.3,
-      "away_implied": 11.2,
-      "game_total_rank": 6
+      "home_implied": 32.8,
+      "away_implied": 12.7,
+      "game_total_rank": 5
     },
     {
       "home_team": "Los Angeles Chargers",
       "away_team": "Kansas City Chiefs",
       "game_total": 43.5,
-      "home_implied": 10.2,
-      "away_implied": 33.3,
-      "game_total_rank": 9
+      "home_implied": 9.7,
+      "away_implied": 33.8,
+      "game_total_rank": 8
     },
     {
       "home_team": "Atlanta Falcons",
       "away_team": "New Orleans Saints",
       "game_total": 44.5,
-      "home_implied": 17.7,
-      "away_implied": 26.8,
-      "game_total_rank": 8
+      "home_implied": 18.0,
+      "away_implied": 26.5,
+      "game_total_rank": 7
     },
     {
       "home_team": "Miami Dolphins",
       "away_team": "Buffalo Bills",
       "game_total": 43.5,
-      "home_implied": 3.7,
-      "away_implied": 39.8,
-      "game_total_rank": 10
+      "home_implied": 3.9,
+      "away_implied": 39.6,
+      "game_total_rank": 9
     },
     {
       "home_team": "Carolina Panthers",
       "away_team": "Seattle Seahawks",
       "game_total": 45.5,
-      "home_implied": 17.5,
-      "away_implied": 28.0,
-      "game_total_rank": 7
+      "home_implied": 17.8,
+      "away_implied": 27.7,
+      "game_total_rank": 6
     },
     {
       "home_team": "Cleveland Browns",
       "away_team": "Indianapolis Colts",
-      "game_total": 39.5,
-      "home_implied": 26.6,
-      "away_implied": 12.9,
-      "game_total_rank": 14
+      "game_total": 40.5,
+      "home_implied": 28.1,
+      "away_implied": 12.4,
+      "game_total_rank": 11
     },
     {
       "home_team": "Dallas Cowboys",
       "away_team": "New York Giants",
-      "game_total": 52.5,
-      "home_implied": 30.0,
-      "away_implied": 22.5,
+      "game_total": 53.5,
+      "home_implied": 32.6,
+      "away_implied": 20.9,
       "game_total_rank": 1
     },
     {
       "home_team": "Green Bay Packers",
       "away_team": "Los Angeles Chargers",
       "game_total": 40.5,
-      "home_implied": 14.7,
-      "away_implied": 25.8,
-      "game_total_rank": 13
+      "home_implied": 14.5,
+      "away_implied": 26.0,
+      "game_total_rank": 12
     },
     {
       "home_team": "New York Giants",
       "away_team": "Minnesota Vikings",
       "game_total": 37.5,
-      "home_implied": 13.1,
-      "away_implied": 24.4,
-      "game_total_rank": 17
+      "home_implied": 12.9,
+      "away_implied": 24.6,
+      "game_total_rank": 16
     },
     {
       "home_team": "Tennessee Titans",
       "away_team": "Pittsburgh Steelers",
       "game_total": 38.5,
-      "home_implied": 18.2,
-      "away_implied": 20.3,
-      "game_total_rank": 15
+      "home_implied": 17.8,
+      "away_implied": 20.7,
+      "game_total_rank": 14
     },
     {
       "home_team": "Arizona Cardinals",
       "away_team": "Las Vegas Raiders",
       "game_total": 46.5,
-      "home_implied": 13.7,
-      "away_implied": 32.8,
-      "game_total_rank": 5
+      "home_implied": 12.8,
+      "away_implied": 33.7,
+      "game_total_rank": 4
     },
     {
       "home_team": "San Francisco 49ers",
       "away_team": "Philadelphia Eagles",
-      "game_total": 43.5,
-      "home_implied": 40.0,
-      "away_implied": 3.5,
-      "game_total_rank": 11
+      "game_total": 39.5,
+      "home_implied": 36.3,
+      "away_implied": 3.2,
+      "game_total_rank": 13
     },
     {
       "home_team": "Chicago Bears",
       "away_team": "Detroit Lions",
-      "game_total": 51.5,
-      "home_implied": 33.8,
-      "away_implied": 17.7,
+      "game_total": 49.5,
+      "home_implied": 32.3,
+      "away_implied": 17.2,
       "game_total_rank": 3
     },
     {
       "home_team": "New England Patriots",
       "away_team": "Denver Broncos",
       "game_total": 38.5,
-      "home_implied": 15.3,
-      "away_implied": 23.2,
-      "game_total_rank": 16
+      "home_implied": 15.7,
+      "away_implied": 22.8,
+      "game_total_rank": 15
     },
     {
       "home_team": "Green Bay Packers",
       "away_team": "Houston Texans",
-      "game_total": 43.5,
-      "home_implied": 27.2,
-      "away_implied": 16.3,
-      "game_total_rank": 12
+      "game_total": 42.5,
+      "home_implied": 27.1,
+      "away_implied": 15.4,
+      "game_total_rank": 10
     }
   ],
   "teams": {
     "Cincinnati Bengals": {
-      "implied_total": 40.7,
+      "implied_total": 40.8,
       "implied_total_rank": 1,
       "game_total": 51.5,
       "game_total_rank": 2,
       "opponent": "Baltimore Ravens"
     },
-    "San Francisco 49ers": {
-      "implied_total": 40.0,
+    "Buffalo Bills": {
+      "implied_total": 39.6,
       "implied_total_rank": 2,
       "game_total": 43.5,
-      "game_total_rank": 11,
-      "opponent": "Philadelphia Eagles"
-    },
-    "Buffalo Bills": {
-      "implied_total": 39.8,
-      "implied_total_rank": 3,
-      "game_total": 43.5,
-      "game_total_rank": 10,
+      "game_total_rank": 9,
       "opponent": "Miami Dolphins"
     },
-    "Detroit Lions": {
-      "implied_total": 17.7,
-      "implied_total_rank": 21,
-      "game_total": 50.5,
-      "game_total_rank": 4,
-      "opponent": "Chicago Bears"
-    },
-    "Jacksonville Jaguars": {
-      "implied_total": 34.3,
-      "implied_total_rank": 5,
-      "game_total": 45.5,
-      "game_total_rank": 6,
-      "opponent": "Washington Commanders"
-    },
-    "Chicago Bears": {
-      "implied_total": 33.8,
-      "implied_total_rank": 6,
-      "game_total": 51.5,
-      "game_total_rank": 3,
-      "opponent": "Detroit Lions"
+    "San Francisco 49ers": {
+      "implied_total": 36.3,
+      "implied_total_rank": 3,
+      "game_total": 39.5,
+      "game_total_rank": 13,
+      "opponent": "Philadelphia Eagles"
     },
     "Kansas City Chiefs": {
-      "implied_total": 33.3,
-      "implied_total_rank": 7,
+      "implied_total": 33.8,
+      "implied_total_rank": 4,
       "game_total": 43.5,
-      "game_total_rank": 9,
+      "game_total_rank": 8,
       "opponent": "Los Angeles Chargers"
     },
     "Las Vegas Raiders": {
-      "implied_total": 32.8,
-      "implied_total_rank": 8,
+      "implied_total": 33.7,
+      "implied_total_rank": 5,
       "game_total": 46.5,
-      "game_total_rank": 5,
+      "game_total_rank": 4,
       "opponent": "Arizona Cardinals"
     },
+    "Jacksonville Jaguars": {
+      "implied_total": 32.8,
+      "implied_total_rank": 6,
+      "game_total": 45.5,
+      "game_total_rank": 5,
+      "opponent": "Washington Commanders"
+    },
     "Dallas Cowboys": {
-      "implied_total": 30.0,
-      "implied_total_rank": 9,
-      "game_total": 52.5,
+      "implied_total": 32.6,
+      "implied_total_rank": 7,
+      "game_total": 53.5,
       "game_total_rank": 1,
       "opponent": "New York Giants"
     },
+    "Chicago Bears": {
+      "implied_total": 32.3,
+      "implied_total_rank": 8,
+      "game_total": 49.5,
+      "game_total_rank": 3,
+      "opponent": "Detroit Lions"
+    },
+    "Cleveland Browns": {
+      "implied_total": 28.1,
+      "implied_total_rank": 9,
+      "game_total": 40.5,
+      "game_total_rank": 11,
+      "opponent": "Indianapolis Colts"
+    },
     "Seattle Seahawks": {
-      "implied_total": 28.0,
+      "implied_total": 27.7,
       "implied_total_rank": 10,
       "game_total": 45.5,
-      "game_total_rank": 7,
+      "game_total_rank": 6,
       "opponent": "Carolina Panthers"
     },
     "Green Bay Packers": {
-      "implied_total": 14.7,
-      "implied_total_rank": 25,
+      "implied_total": 14.5,
+      "implied_total_rank": 24,
       "game_total": 40.5,
-      "game_total_rank": 13,
+      "game_total_rank": 12,
       "opponent": "Los Angeles Chargers"
     },
     "New Orleans Saints": {
-      "implied_total": 26.8,
+      "implied_total": 26.5,
       "implied_total_rank": 12,
       "game_total": 44.5,
-      "game_total_rank": 8,
+      "game_total_rank": 7,
       "opponent": "Atlanta Falcons"
     },
-    "Cleveland Browns": {
-      "implied_total": 26.6,
-      "implied_total_rank": 13,
-      "game_total": 39.5,
-      "game_total_rank": 14,
-      "opponent": "Indianapolis Colts"
-    },
     "Los Angeles Chargers": {
-      "implied_total": 10.2,
-      "implied_total_rank": 32,
+      "implied_total": 9.7,
+      "implied_total_rank": 30,
       "game_total": 43.5,
-      "game_total_rank": 9,
+      "game_total_rank": 8,
       "opponent": "Kansas City Chiefs"
     },
     "Minnesota Vikings": {
-      "implied_total": 24.4,
-      "implied_total_rank": 15,
+      "implied_total": 24.6,
+      "implied_total_rank": 14,
       "game_total": 37.5,
-      "game_total_rank": 17,
+      "game_total_rank": 16,
       "opponent": "New York Giants"
     },
     "Denver Broncos": {
-      "implied_total": 23.2,
-      "implied_total_rank": 16,
+      "implied_total": 22.8,
+      "implied_total_rank": 15,
       "game_total": 38.5,
-      "game_total_rank": 16,
+      "game_total_rank": 15,
       "opponent": "New England Patriots"
     },
     "New York Giants": {
-      "implied_total": 13.1,
-      "implied_total_rank": 28,
-      "game_total": 50.5,
-      "game_total_rank": 4,
+      "implied_total": 12.9,
+      "implied_total_rank": 25,
+      "game_total": 53.5,
+      "game_total_rank": 1,
       "opponent": "Minnesota Vikings"
     },
     "Pittsburgh Steelers": {
-      "implied_total": 20.3,
-      "implied_total_rank": 18,
+      "implied_total": 20.7,
+      "implied_total_rank": 17,
       "game_total": 38.5,
-      "game_total_rank": 15,
+      "game_total_rank": 14,
       "opponent": "Tennessee Titans"
     },
-    "Tennessee Titans": {
-      "implied_total": 18.2,
-      "implied_total_rank": 19,
-      "game_total": 38.5,
-      "game_total_rank": 15,
-      "opponent": "Pittsburgh Steelers"
-    },
     "Atlanta Falcons": {
-      "implied_total": 17.7,
-      "implied_total_rank": 20,
+      "implied_total": 18.0,
+      "implied_total_rank": 18,
       "game_total": 44.5,
-      "game_total_rank": 8,
+      "game_total_rank": 7,
       "opponent": "New Orleans Saints"
     },
     "Carolina Panthers": {
-      "implied_total": 17.5,
-      "implied_total_rank": 22,
-      "game_total": 45.5,
-      "game_total_rank": 7,
-      "opponent": "Seattle Seahawks"
-    },
-    "Houston Texans": {
-      "implied_total": 16.3,
-      "implied_total_rank": 23,
-      "game_total": 43.5,
-      "game_total_rank": 12,
-      "opponent": "Green Bay Packers"
-    },
-    "New England Patriots": {
-      "implied_total": 15.3,
-      "implied_total_rank": 24,
-      "game_total": 38.5,
-      "game_total_rank": 16,
-      "opponent": "Denver Broncos"
-    },
-    "Arizona Cardinals": {
-      "implied_total": 13.7,
-      "implied_total_rank": 26,
-      "game_total": 46.5,
-      "game_total_rank": 5,
-      "opponent": "Las Vegas Raiders"
-    },
-    "Indianapolis Colts": {
-      "implied_total": 12.9,
-      "implied_total_rank": 29,
-      "game_total": 39.5,
-      "game_total_rank": 14,
-      "opponent": "Cleveland Browns"
-    },
-    "Washington Commanders": {
-      "implied_total": 11.2,
-      "implied_total_rank": 30,
+      "implied_total": 17.8,
+      "implied_total_rank": 19,
       "game_total": 45.5,
       "game_total_rank": 6,
+      "opponent": "Seattle Seahawks"
+    },
+    "Tennessee Titans": {
+      "implied_total": 17.8,
+      "implied_total_rank": 20,
+      "game_total": 38.5,
+      "game_total_rank": 14,
+      "opponent": "Pittsburgh Steelers"
+    },
+    "Detroit Lions": {
+      "implied_total": 17.2,
+      "implied_total_rank": 21,
+      "game_total": 49.5,
+      "game_total_rank": 3,
+      "opponent": "Chicago Bears"
+    },
+    "New England Patriots": {
+      "implied_total": 15.7,
+      "implied_total_rank": 22,
+      "game_total": 38.5,
+      "game_total_rank": 15,
+      "opponent": "Denver Broncos"
+    },
+    "Houston Texans": {
+      "implied_total": 15.4,
+      "implied_total_rank": 23,
+      "game_total": 42.5,
+      "game_total_rank": 10,
+      "opponent": "Green Bay Packers"
+    },
+    "Arizona Cardinals": {
+      "implied_total": 12.8,
+      "implied_total_rank": 26,
+      "game_total": 46.5,
+      "game_total_rank": 4,
+      "opponent": "Las Vegas Raiders"
+    },
+    "Washington Commanders": {
+      "implied_total": 12.7,
+      "implied_total_rank": 27,
+      "game_total": 45.5,
+      "game_total_rank": 5,
       "opponent": "Jacksonville Jaguars"
     },
+    "Indianapolis Colts": {
+      "implied_total": 12.4,
+      "implied_total_rank": 28,
+      "game_total": 40.5,
+      "game_total_rank": 11,
+      "opponent": "Cleveland Browns"
+    },
     "Baltimore Ravens": {
-      "implied_total": 10.8,
-      "implied_total_rank": 31,
+      "implied_total": 10.7,
+      "implied_total_rank": 29,
       "game_total": 51.5,
       "game_total_rank": 2,
       "opponent": "Cincinnati Bengals"
     },
     "Miami Dolphins": {
-      "implied_total": 3.7,
-      "implied_total_rank": 33,
+      "implied_total": 3.9,
+      "implied_total_rank": 31,
       "game_total": 43.5,
-      "game_total_rank": 10,
+      "game_total_rank": 9,
       "opponent": "Buffalo Bills"
     },
     "Philadelphia Eagles": {
-      "implied_total": 3.5,
-      "implied_total_rank": 34,
-      "game_total": 43.5,
-      "game_total_rank": 11,
+      "implied_total": 3.2,
+      "implied_total_rank": 32,
+      "game_total": 39.5,
+      "game_total_rank": 13,
       "opponent": "San Francisco 49ers"
     }
   },
